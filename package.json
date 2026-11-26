@@ -1,0 +1,9 @@
+{
+  "name": "alvarez-household-ledger",
+  "private": true,
+  "type": "module",
+  "description": "Alvarez Household Ledger — a working household budget site for make.fun.",
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alvarez Household Ledger: a calm monthly budget, a full transaction ledger, bills, savings goals, reports and three calculators for a fictional family of four.">
+<title>Overview · Alvarez Household Ledger</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nNycgZmlsbD0nIzFkNWI0NicvPjxyZWN0IHg9JzcuNScgeT0nMTcnIHdpZHRoPSc0LjInIGhlaWdodD0nNy41JyByeD0nMS4zJyBmaWxsPScjZmRmYWYzJy8+PHJlY3QgeD0nMTMuOScgeT0nMTInIHdpZHRoPSc0LjInIGhlaWdodD0nMTIuNScgcng9JzEuMycgZmlsbD0nI2ZkZmFmMycvPjxyZWN0IHg9JzIwLjMnIHk9JzcuNScgd2lkdGg9JzQuMicgaGVpZ2h0PScxNycgcng9JzEuMycgZmlsbD0nI2Q5YTM1YycvPjwvc3ZnPg==">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#view">Skip to the page content</a>
+
+<div class="frame">
+  <aside class="rail">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="10" fill="#e4ece5"></rect>
+        <rect x="9" y="22" width="5" height="9" rx="1.5" fill="#1d5b46"></rect>
+        <rect x="17.5" y="16" width="5" height="15" rx="1.5" fill="#1d5b46"></rect>
+        <rect x="26" y="10" width="5" height="21" rx="1.5" fill="#b8752e"></rect>
+      </svg>
+      <span class="brand-word"><b>Alvarez</b><i>Household Ledger</i></span>
+    </a>
+
+    <nav id="side-nav" class="rail-nav" aria-label="Sections">
+      <a href="#/" data-page="overview"><span class="n">01</span>Overview</a>
+      <a href="#/transactions" data-page="transactions"><span class="n">02</span>Transactions</a>
+      <a href="#/budgets" data-page="budgets"><span class="n">03</span>Budgets</a>
+      <a href="#/bills" data-page="bills"><span class="n">04</span>Bills &amp; recurring</a>
+      <a href="#/goals" data-page="goals"><span class="n">05</span>Savings goals</a>
+      <a href="#/reports" data-page="reports"><span class="n">06</span>Reports</a>
+      <a href="#/tools" data-page="tools"><span class="n">07</span>Tools</a>
+      <a href="#/household" data-page="household"><span class="n">08</span>Household</a>
+    </nav>
+
+    <p class="rail-note"><span class="pulse" aria-hidden="true"></span>Local demo · no network</p>
+  </aside>
+
+  <main class="canvas">
+    <div class="topline">
+      <p class="crumb" id="crumb">Overview</p>
+      <label class="monthpick"><span>Month</span>
+        <select id="month">
+          <option value="2026-06">June 2026</option>
+          <option value="2026-07">July 2026</option>
+          <option value="2026-08">August 2026</option>
+          <option value="2026-09">September 2026</option>
+          <option value="2026-10">October 2026</option>
+          <option value="2026-11" selected>November 2026</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="view" class="view" tabindex="-1"></div>
+
+    <footer class="foot">
+      <p><span id="foot-name">Alvarez Household</span> — fictional demo data, stored in this browser.</p>
+      <nav aria-label="Footer">
+        <a href="#/transactions">Transactions</a>
+        <a href="#/budgets">Budgets</a>
+        <a href="#/bills">Bills</a>
+        <a href="#/goals">Goals</a>
+        <a href="#/reports">Reports</a>
+        <a href="#/tools">Tools</a>
+        <a href="#/household">Household</a>
+      </nav>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

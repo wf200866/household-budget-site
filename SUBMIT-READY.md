@@ -7,7 +7,7 @@
 | commit | `5d08191c62c6c604f76f30744a9e92b1ca59748f` |
 | title | Alvarez Household Ledger — household budget site v1 |
 | submission id | `01a21871-7c94-7177-9934-98616ba85d19` |
-| status at last poll | `submitted` — received, intake checks all pass, grading queued |
+| status at last poll | `checked` — every validity check passed, dev grading under way; outcome not decided. No score shows before round 1 is judged (cutoff 2026-11-27T08:57:00Z). |
 | claim code | **not in this public repository**; kept in the entrant's local file `claim-code.txt` beside the work folder and in the Phase B session log |
 | keypair | passed to the kit only as a file path; never copied and never read into this session |
 | transcripts | `best-household-budget-site-20261126-1457-kit/transcripts.tar.gz` (405,585 bytes, sha256 `cfebaa0bf746e12cb417cc1aaef0199b4819ae691d350c6b65506ab2408da600`) |

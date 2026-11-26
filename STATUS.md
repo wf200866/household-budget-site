@@ -10,7 +10,7 @@ pre-opening and are not included.
 | 2 — site | done | every file written fresh in this session: `app/index.html`, `app/style.css`, `app/app.js`, `app/data.js`, `main.ts`, `serve.ts`, `shots.json`, `shots.mjs`, `smoke.mjs`, `README.md`, `LICENSE`, `.makefun/owner.json`; `vendor/makefun-frontend.ts` copied unchanged from the kit |
 | 3 — verify | done | deterministic build, 4 screenshots, 20/20 smoke checks, full arithmetic audit, reference and placeholder scan, desktop + phone geometry audit — all green (see `VERIFY.md`) |
 | 4 — bundle + kit check | done | `transcripts.tar.gz` 405,585 bytes, one session (this one, 63 turns) plus the parent chat; `makefun check` 14 passed / 0 failed / 6 skipped / 5 at submission, `thinking_reproduces` 46.3% authored |
-| 5 — submit | done | submission `01a21871-7c94-7177-9934-98616ba85d19` accepted for `5d08191c62c6c604f76f30744a9e92b1ca59748f`; every intake check passes, grading queued (stage `submitted`); claim code kept out of this public repo |
+| 5 — submit | done | submission `01a21871-7c94-7177-9934-98616ba85d19` accepted for `5d08191c62c6c604f76f30744a9e92b1ca59748f`; every intake check passes, dev grading under way — every validity check passed (stage "checked", outcome not decided; no score before round 1 cutoff); claim code kept out of this public repo |
 
 ## Fixes carried from the Phase A receipt
 
